@@ -29,9 +29,6 @@ export async function NavbarWithContent() {
             Boolean(item?.label?.trim() && item?.href?.trim()),
         ) ?? [];
 
-    const primaryCtaLabel = site.navigation?.primaryCta?.label?.trim() || undefined;
-    const primaryCtaHref = site.navigation?.primaryCta?.href?.trim() || undefined;
-
     return (
         <Navbar
             logoSrc={resolveLogoSrc({
@@ -44,8 +41,6 @@ export async function NavbarWithContent() {
                 "Website"
             }
             navItems={navItems.length ? navItems : undefined}
-            primaryCtaLabel={primaryCtaLabel}
-            primaryCtaHref={primaryCtaHref}
         />
     );
 }

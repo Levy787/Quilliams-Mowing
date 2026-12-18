@@ -53,13 +53,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry(`${BASE_URL}/services`),
     entry(`${BASE_URL}/projects`),
     entry(`${BASE_URL}/pricing`),
-    entry(`${BASE_URL}/contact`),
-    entry(`${BASE_URL}/quote`),
     entry(`${BASE_URL}/about`),
     entry(`${BASE_URL}/areas`),
     entry(`${BASE_URL}/blog`, latestBlogDate),
     entry(`${BASE_URL}/site-map`),
-    entry(`${BASE_URL}/refer`),
     entry(`${BASE_URL}/privacy`),
     entry(`${BASE_URL}/terms`),
   ];

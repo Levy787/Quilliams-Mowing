@@ -106,11 +106,16 @@ const nextConfig: NextConfig = {
         destination: "/about",
         permanent: true,
       },
-      {
-        source: "/contact-us",
-        destination: "/contact",
-        permanent: true,
-      },
+      // Closed to new clients: pages for enquiries, quotes, referrals and offers are gone
+      ...[
+        "/contact",
+        "/contact-us",
+        "/quote",
+        "/quote-success",
+        "/refer",
+        "/offers/:path*",
+        "/spring-cleanup-special",
+      ].map((source) => ({ source, destination: "/", permanent: false })),
       // Removed feature
       {
         source: "/scheduler",
@@ -130,11 +135,6 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       // 404s found in Google Search Console
-      {
-        source: "/quote-success",
-        destination: "/quote",
-        permanent: true,
-      },
       {
         source: "/gardening-services",
         destination: "/services",

@@ -112,10 +112,7 @@ function makeDoc({ title, href, type, snippet }, payloadStrings) {
 }
 
 function priorityFor({ href, type }) {
-  // Highest: conversion-oriented pages
-  if (href === "/contact" || href === "/quote") return 80;
-
-  // Next: project pages (including landing)
+  // Highest: project pages (including landing)
   if (type === "project" || href === "/projects" || href.startsWith("/projects/")) return 80;
 
   // Next: service pages (including landing)
@@ -142,8 +139,6 @@ async function main() {
     { file: "pricing.json", title: "Pricing", href: "/pricing", type: "page" },
     { file: "services-landing.json", title: "Services", href: "/services", type: "page" },
     { file: "projects-landing.json", title: "Projects", href: "/projects", type: "page" },
-    { file: "contact.json", title: "Contact", href: "/contact", type: "page" },
-    { file: "quote.json", title: "Get a Quote", href: "/quote", type: "page" },
     { file: "privacy.json", title: "Privacy Policy", href: "/privacy", type: "page" },
     { file: "terms.json", title: "Terms & Conditions", href: "/terms", type: "page" },
   ];
@@ -199,22 +194,6 @@ async function main() {
             : guessSnippet(json);
 
       docs.push(makeDoc({ title, href: `/projects/${slug}`, type: "project", snippet }, collectStrings(json)));
-    }
-  } catch {
-    // ignore
-  }
-
-  // Offers
-  const offersDir = path.join(contentDir, "offers");
-  try {
-    const offerFiles = await listJsonFiles(offersDir);
-    for (const filePath of offerFiles) {
-      const json = await readJson(filePath);
-      const slug = (typeof json.slug === "string" && json.slug.trim()) ? json.slug.trim() : toSlugFromFile(filePath);
-      const title = (typeof json.headline === "string" && json.headline.trim()) ? json.headline.trim() : slug;
-      const snippet = (typeof json.subheadline === "string" && json.subheadline.trim()) ? json.subheadline.trim() : guessSnippet(json);
-
-      docs.push(makeDoc({ title, href: `/${slug}`, type: "offer", snippet }, collectStrings(json)));
     }
   } catch {
     // ignore

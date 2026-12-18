@@ -4,7 +4,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { FileText, Menu } from "lucide-react";
+import { Menu } from "lucide-react";
 
 import {
     NavigationMenu,
@@ -13,7 +13,6 @@ import {
     NavigationMenuList,
     navigationMenuTriggerStyle,
 } from "@/components/ui/navigation-menu";
-import { Button } from "@/components/ui/button";
 import { NavbarSearch } from "@/components/layout/NavbarSearch";
 
 const DEFAULT_NAV_ITEMS = [
@@ -22,7 +21,6 @@ const DEFAULT_NAV_ITEMS = [
     { label: "Pricing", href: "/pricing" },
     { label: "Services", href: "/services" },
     { label: "Projects", href: "/projects" },
-    { label: "Contact", href: "/contact" },
 ] as const;
 
 type NavItem = { label: string; href: string };
@@ -31,14 +29,10 @@ export function Navbar({
     logoSrc = "/logos/logo-icon-text.webp",
     logoAlt = "Quilliams Gardening & Landscaping",
     navItems = DEFAULT_NAV_ITEMS,
-    primaryCtaLabel = "Get a Quote",
-    primaryCtaHref = "/quote",
 }: {
     logoSrc?: string;
     logoAlt?: string;
     navItems?: ReadonlyArray<NavItem>;
-    primaryCtaLabel?: string;
-    primaryCtaHref?: string;
 } = {}) {
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -85,14 +79,6 @@ export function Navbar({
 
                         <NavbarSearch />
 
-                        {/* Let's Talk Button */}
-                        <Button className="hidden md:inline-flex" asChild>
-                            <Link href={primaryCtaHref}>
-                                {primaryCtaLabel}
-                                <FileText className="w-4 h-4" aria-hidden />
-                            </Link>
-                        </Button>
-
                         {/* Grid/Menu Icon */}
                         <button
                             className="flex min-h-12 min-w-12 items-center justify-center text-muted-foreground hover:text-primary transition-colors lg:hidden"
@@ -121,12 +107,6 @@ export function Navbar({
                                 </li>
                             ))}
                         </ul>
-                        <Button className="mt-4 w-full" size="lg" asChild>
-                            <Link href={primaryCtaHref} onClick={() => setMobileMenuOpen(false)}>
-                                {primaryCtaLabel}
-                                <FileText className="w-4 h-4" aria-hidden />
-                            </Link>
-                        </Button>
                     </div>
                 )}
             </div>

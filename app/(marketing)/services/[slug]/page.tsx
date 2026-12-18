@@ -75,7 +75,6 @@ export default async function ServiceDetailPage({
                 links={[
                     ...relatedLinks,
                     { label: "View All Services", href: "/services" },
-                    { label: "Get a Quote", href: "/quote" },
                     { label: "Areas We Cover", href: "/areas" },
                 ]}
             />

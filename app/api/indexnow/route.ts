@@ -21,8 +21,6 @@ export async function POST(request: Request) {
     `${SITE_URL}/services`,
     `${SITE_URL}/projects`,
     `${SITE_URL}/pricing`,
-    `${SITE_URL}/contact`,
-    `${SITE_URL}/quote`,
     `${SITE_URL}/about`,
     `${SITE_URL}/areas`,
     `${SITE_URL}/blog`,

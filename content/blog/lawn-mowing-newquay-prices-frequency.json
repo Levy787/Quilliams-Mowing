@@ -19,7 +19,7 @@
   },
   "quickAnswer": {
     "title": "Quick answer",
-    "body": "For lawn mowing in Newquay, a small front lawn usually costs around £20 to £30 per cut when the grass is under control and access is simple. An average family garden is often £30 to £50. First cuts on long, wet or neglected grass can cost more because they take extra strimming, slower mowing, edging and cleanup. Around Newquay, Porth, Pentire, Crantock and Trevarrian, most lawns benefit from fortnightly cuts through the main growing season, with weekly cuts for neat holiday-let gardens or fast-growing lawns and occasional winter cuts when the weather stays mild. The quickest way to get an accurate quote is to send a few photos showing the lawn, gate access, paths, edges and where clippings or green waste should go."
+    "body": "For lawn mowing in Newquay, a small front lawn usually costs around £20 to £30 per cut when the grass is under control and access is simple. An average family garden is often £30 to £50. First cuts on long, wet or neglected grass can cost more because they take extra strimming, slower mowing, edging and cleanup. Around Newquay, Porth, Pentire and Crantock, most lawns benefit from fortnightly cuts through the main growing season, with weekly cuts for neat holiday-let gardens or fast-growing lawns and occasional winter cuts when the weather stays mild. The quickest way to get an accurate quote is to send a few photos showing the lawn, gate access, paths, edges and where clippings or green waste should go."
   },
   "sections": [
     {
@@ -315,10 +315,6 @@
     {
       "label": "Best gardeners in Newquay",
       "href": "/blog/best-gardeners-newquay"
-    },
-    {
-      "label": "Request a mowing quote",
-      "href": "/quote"
     }
   ],
   "itemList": {
@@ -331,10 +327,6 @@
       {
         "label": "Confirm edges, strimming and clippings",
         "href": "/services/lawn-care"
-      },
-      {
-        "label": "Send photos for an accurate quote",
-        "href": "/quote"
       }
     ]
   },
@@ -356,8 +348,8 @@
       "answer": "Yes, but I usually price the first visit as a reset rather than a normal maintenance cut. Long wet grass often needs strimming first, a higher initial cut and extra cleanup before it can move onto a regular mowing schedule."
     },
     {
-      "question": "Do you cover Porth, Pentire, Crantock and Trevarrian?",
-      "answer": "Yes. I am based near Newquay and regularly work around Porth, Pentire, Crantock, Trevarrian, St Columb Major and nearby north Cornwall villages. Send your postcode and a few photos and I will confirm availability."
+      "question": "Do you cover Porth, Pentire and Crantock?",
+      "answer": "Yes. I am based near Newquay and regularly work around Porth, Pentire, Crantock, St Columb Major and nearby north Cornwall villages. Send your postcode and a few photos and I will confirm availability."
     }
   ]
 }

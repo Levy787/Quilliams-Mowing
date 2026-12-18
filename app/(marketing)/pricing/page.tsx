@@ -6,8 +6,6 @@ import { PricingFAQ } from "./PricingFAQ";
 import { PricingGuide } from "./PricingGuide";
 import { PricingHero } from "./PricingHero";
 
-import { QuoteActionStrip } from "@/components/reusable/QuoteActionStrip";
-import { QuoteCtaBand } from "@/components/reusable/QuoteCtaBand";
 import { getPricingContent } from "@/lib/keystatic-reader";
 import { buildMetadata } from "@/lib/seo";
 import { FAQSchema } from "@/components/seo/FAQSchema";
@@ -91,18 +89,10 @@ export default async function PricingPage() {
             <FAQSchema items={faqItems} />
             <OfferCatalogSchema items={PRICING_OFFERS} />
             <PricingHero {...pricing.hero} />
-            <QuoteActionStrip
-                heading="Want the real price, not a guide?"
-                body="Use the calculator for a rough range, or send the job details for a fixed quote."
-            />
             <PricingGuide />
             <PricingCalculator {...pricing.calculator} />
             <PricingBreakdown {...pricing.breakdown} />
             <PricingFAQ {...pricing.faq} />
-            <QuoteCtaBand
-                heading="Want a price for your exact garden?"
-                body="The prices above are guides. Send me a few details and I'll give you a clear, fixed quote, usually within 24 hours. No obligation."
-            />
         </main>
     );
 }

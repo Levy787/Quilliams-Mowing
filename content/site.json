@@ -30,10 +30,6 @@
       {
         "label": "Blog",
         "href": "/blog"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact"
       }
     ],
     "primaryCta": {
@@ -74,8 +70,8 @@
       }
     ],
     "phoneLabel": "Phone",
-    "phoneNumber": "07593121621",
-    "phoneDisplay": "07593 121 621",
+    "phoneNumber": "",
+    "phoneDisplay": "",
     "subscribeHeading": "Subscribe",
     "subscribeText": "Subscribe & Receive Our Offers and Updates to Your Inbox Directly.",
     "socialLinks": [

@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 
-import Link from "next/link";
-
 import { Card, CardContent } from "@/components/ui/card";
-import { getContactContent, getPrivacyContent } from "@/lib/keystatic-reader";
+import { getPrivacyContent } from "@/lib/keystatic-reader";
 import { buildMetadata } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -19,10 +17,6 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function PrivacyPage() {
     const privacy = await getPrivacyContent();
-    const contact = await getContactContent();
-    const email = contact.details.emailAddress;
-    const phoneTel = contact.details.phoneTel;
-    const phoneDisplay = contact.details.phoneDisplay;
 
     return (
         <main>
@@ -52,8 +46,6 @@ export default async function PrivacyPage() {
                         <CardContent className="px-6 py-8 md:px-10 md:py-10">
                             <div className="space-y-8">
                                 {privacy.sections.map((section) => {
-                                    const isContactSection =
-                                        section.title.trim().toLowerCase() === "contact us";
 
                                     return (
                                         <section key={section.title} className="space-y-3">
@@ -78,28 +70,6 @@ export default async function PrivacyPage() {
                                                 </ul>
                                             ) : null}
 
-                                            {isContactSection ? (
-                                                <div className="text-sm md:text-base text-muted-foreground">
-                                                    <div>
-                                                        Email:{" "}
-                                                        <Link
-                                                            href={`mailto:${email}`}
-                                                            className="text-foreground hover:underline underline-offset-4"
-                                                        >
-                                                            {email}
-                                                        </Link>
-                                                    </div>
-                                                    <div className="mt-2">
-                                                        Phone:{" "}
-                                                        <Link
-                                                            href={`tel:${phoneTel}`}
-                                                            className="text-foreground hover:underline underline-offset-4"
-                                                        >
-                                                            {phoneDisplay}
-                                                        </Link>
-                                                    </div>
-                                                </div>
-                                            ) : null}
                                         </section>
                                     );
                                 })}
