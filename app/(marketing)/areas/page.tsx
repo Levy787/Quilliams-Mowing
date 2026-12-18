@@ -33,7 +33,7 @@ export default function AreasPage() {
                 </p>
                 
                 <p className="mb-8">
-                    Based in Trevarrian near Newquay, I provide gardening and practical landscaping across nearby north Cornwall.
+                    Based near Newquay, I provide gardening and practical landscaping across nearby north Cornwall.
                     Whether you need regular maintenance or a one-off project, start with the areas below.
                 </p>
                 

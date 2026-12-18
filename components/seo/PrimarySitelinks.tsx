@@ -17,11 +17,6 @@ const PRIMARY_LINKS = [
     label: "Gardening Prices",
     description: "Plan your budget with clear 2026 price ranges for common jobs.",
   },
-  {
-    href: "/quote",
-    label: "Get a Free Quote",
-    description: "Send a postcode, short description and photos for a clear quote.",
-  },
 ] as const;
 
 export function PrimarySitelinks() {
@@ -50,7 +45,7 @@ export function PrimarySitelinks() {
 
         <nav
           aria-label="Popular gardening pages"
-          className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4"
+          className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3"
         >
           {PRIMARY_LINKS.map((item) => (
             <Link

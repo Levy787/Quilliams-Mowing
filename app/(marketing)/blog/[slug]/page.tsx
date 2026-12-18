@@ -9,8 +9,6 @@ import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 import { FAQSchema } from "@/components/seo/FAQSchema";
 import { ItemListSchema } from "@/components/seo/ItemListSchema";
 import { Button } from "@/components/ui/button";
-import { QuoteActionStrip } from "@/components/reusable/QuoteActionStrip";
-import { QuoteCtaBand } from "@/components/reusable/QuoteCtaBand";
 import { getBlogPostBySlug, listBlogSlugs } from "@/lib/keystatic-reader";
 import type { BlogBlock } from "@/lib/blog";
 import { buildMetadata } from "@/lib/seo";
@@ -214,10 +212,6 @@ export default async function BlogPostPage({
         question: faq.question,
         answer: faq.answer,
     }));
-    const primaryHeroCta =
-        slug === "best-gardeners-newquay"
-            ? "Get a Newquay gardener quote"
-            : "Get a quote";
 
     return (
         <main className="min-h-screen bg-background">
@@ -292,12 +286,6 @@ export default async function BlogPostPage({
                                         </span>
                                     </div>
                                     <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-                                        <Button asChild size="lg">
-                                            <Link href="/quote">
-                                                {primaryHeroCta}
-                                                <ArrowRight className="size-4" aria-hidden="true" />
-                                            </Link>
-                                        </Button>
                                         <Button asChild variant="secondary" size="lg">
                                             <Link href="/pricing">View prices</Link>
                                         </Button>
@@ -308,12 +296,6 @@ export default async function BlogPostPage({
                     </div>
                 </section>
 
-                <QuoteActionStrip
-                    heading="Want this handled for you?"
-                    body="If the job sounds bigger than a quick tidy, send the details and Levi will quote it."
-                    className="pb-0"
-                />
-
                 <div className="container mx-auto max-w-5xl px-4 py-12 lg:px-12">
                     <section className="grid gap-8 border-b pb-12 lg:grid-cols-[minmax(0,1.35fr)_minmax(260px,0.65fr)]">
                         <div>
@@ -322,12 +304,6 @@ export default async function BlogPostPage({
                                 {post.quickAnswer.body}
                             </p>
                             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-                                <Button asChild size="lg">
-                                    <Link href="/quote">
-                                        Get a quote
-                                        <ArrowRight className="size-4" aria-hidden="true" />
-                                    </Link>
-                                </Button>
                                 <Button asChild variant="outline" size="lg">
                                     <Link href="/services">View services</Link>
                                 </Button>
@@ -465,11 +441,6 @@ export default async function BlogPostPage({
                         </div>
                     </section>
                 </div>
-
-                <QuoteCtaBand
-                    heading="Need a hand with your own garden?"
-                    body="I cover Newquay, St Columb Major, Padstow, Wadebridge and the surrounding north Cornwall villages. Send a few details and I'll come back with a clear, fixed quote, usually within 24 hours."
-                />
             </article>
         </main>
     );

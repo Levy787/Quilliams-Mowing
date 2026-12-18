@@ -39,11 +39,11 @@
         "href": "/contact"
       },
       "phone": {
-        "label": "Call",
-        "href": "tel:+447593121621"
+        "label": "",
+        "href": ""
       }
     },
-    "footnote": "Prefer a quick message? The quote form works best.",
+    "footnote": "I'm at capacity and not taking on any new clients.",
     "image": {
       "imageFile": "hero/image/imageFile.webp",
       "imageAlt": "Levi Quilliam trimming a large hedge in Cornwall"
@@ -126,7 +126,7 @@
       {
         "tag": "2025",
         "title": "Moved to Cornwall, started Quilliams",
-        "description": "Made the leap. Moved to Trevarrian near Newquay and launched Quilliams Gardening & Landscaping. 120+ projects and counting."
+        "description": "Made the leap. Moved to Cornwall and launched Quilliams Gardening & Landscaping. 120+ projects and counting."
       },
       {
         "tag": "Today",
@@ -175,7 +175,7 @@
   "faq": {
     "badge": "FAQ",
     "title": "Common questions about hiring a gardener in Cornwall.",
-    "description": "If your question isn't answered here, send me a message through the quote form or call me on 07593 121 621.",
+    "description": "Answers to the questions I'm asked most often.",
     "items": [
       {
         "id": "q1",
@@ -190,7 +190,7 @@
       {
         "id": "q3",
         "question": "What areas do you cover?",
-        "answer": "I'm based in Trevarrian near Newquay and cover most of Cornwall including Truro, St Austell, Bodmin, Padstow, Perranporth, and St Ives. If you're unsure whether I cover your area, just ask. I'm usually happy to travel."
+        "answer": "I'm based near Newquay and cover most of Cornwall including Truro, St Austell, Bodmin, Padstow, Perranporth, and St Ives. If you're unsure whether I cover your area, just ask. I'm usually happy to travel."
       },
       {
         "id": "q4",
@@ -200,7 +200,7 @@
       {
         "id": "q5",
         "question": "How do I book?",
-        "answer": "The quickest way is the quote form. Send a few photos and a description and I'll get back to you within 24 hours. You can also call me on 07593 121 621 or send a message through WhatsApp. I usually have availability within the same week."
+        "answer": "I'm at capacity and not taking on any new clients."
       }
     ]
   }

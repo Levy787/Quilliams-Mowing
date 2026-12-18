@@ -20,8 +20,6 @@ const mainPages = [
     { href: "/services", label: "Services" },
     { href: "/projects", label: "Projects" },
     { href: "/pricing", label: "Pricing" },
-    { href: "/quote", label: "Get a Quote" },
-    { href: "/contact", label: "Contact" },
     { href: "/areas", label: "Areas We Cover" },
     { href: "/blog", label: "Blog" },
 ];

@@ -34,7 +34,7 @@
                 "tone": "normal"
             }
         ],
-        "subheading": "Local garden care from Trevarrian near Newquay, covering Newquay, Porth, Pentire, St Austell, Truro, Wadebridge and Padstow. From weekly mowing and garden maintenance to full tidy-ups and practical landscaping, I keep outdoor spaces clean, usable and easy to enjoy.",
+        "subheading": "Local garden care based near Newquay, covering Newquay, Porth, Pentire, St Austell, Truro, Wadebridge and Padstow. From weekly mowing and garden maintenance to full tidy-ups and practical landscaping, I keep outdoor spaces clean, usable and easy to enjoy.",
         "primaryCtaLabel": "Get a Free Quote Today",
         "primaryCtaHref": "/quote",
         "secondaryCtaLabel": "See typical prices",
@@ -179,7 +179,7 @@
     "serviceArea": {
         "badge": "Service area",
         "heading": "Newquay and nearby areas",
-        "body": "I am based in Trevarrian, just outside Newquay, and regularly work across Porth, Pentire, Crantock, St Columb Major, Padstow, Wadebridge, St Austell, Truro, Perranporth and the nearby north Cornwall villages. Send your postcode and a few photos and I will confirm whether I can help.",
+        "body": "I am based just outside Newquay, and regularly work across Porth, Pentire, Crantock, St Columb Major, Padstow, Wadebridge, St Austell, Truro, Perranporth and the nearby north Cornwall villages. Send your postcode and a few photos and I will confirm whether I can help.",
         "chips": [
             "Newquay-based",
             "Photos accepted for quotes",
@@ -190,7 +190,7 @@
         "primaryCtaHref": "/quote",
         "secondaryCtaLabel": "Contact Us",
         "secondaryCtaHref": "/contact",
-        "footnote": "Not sure if you’re in range? Send your postcode in the quote form and I’ll confirm availability, usually the same day.",
+        "footnote": "",
         "map": {
             "centerLat": 50.4772,
             "centerLng": -4.9836,
@@ -292,7 +292,7 @@
             "Answering your",
             "questions"
         ],
-        "description": "Got more questions? Send me a message using the button below.",
+        "description": "Answers to the questions I'm asked most often.",
         "ctaLabel": "Get In Touch",
         "ctaHref": "/contact",
         "decorativeImageFile": "faq/decorativeImageFile.webp",
@@ -326,7 +326,7 @@
             {
                 "id": "areas",
                 "question": "What areas do you cover?",
-                "answer": "I’m based in Trevarrian near Newquay and cover most of Cornwall including Truro, St Austell, Bodmin, Padstow, Perranporth, and St Ives. If you’re unsure whether I reach your area, just ask. I’m usually happy to travel across Cornwall for the right job."
+                "answer": "I’m based near Newquay and cover most of Cornwall including Truro, St Austell, Bodmin, Padstow, Perranporth, and St Ives. If you’re unsure whether I reach your area, just ask. I’m usually happy to travel across Cornwall for the right job."
             }
         ]
     },

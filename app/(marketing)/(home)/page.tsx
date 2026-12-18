@@ -6,14 +6,12 @@ import { AboutUs } from "./AboutUs";
 import { Services } from "./Services";
 import { FAQ } from "./FAQ";
 import { BoldHeadings } from "./BoldHeadings"
-import { LargeCta } from "./LargeCta";
 import {
     DeferredRecentWorks,
     DeferredServiceArea,
     DeferredTestimonials,
 } from "./DeferredHomeSections";
 import { TrustBar } from "@/components/TrustBar";
-import { QuoteActionStrip } from "@/components/reusable/QuoteActionStrip";
 
 import { getHomeContent } from "@/lib/keystatic-reader";
 import { buildMetadata } from "@/lib/seo";
@@ -68,10 +66,6 @@ export default async function Home() {
             <FAQSchema items={faqItems} />
             <Hero {...home.hero} />
             <TrustBar />
-            <QuoteActionStrip
-                heading="Need a garden quote this week?"
-                body="Send a few details or call Levi. Photos are helpful, but a short note is enough to start."
-            />
             <PrimarySitelinks />
             <Stats items={home.stats} />
             <AboutUs {...home.about} />
@@ -80,7 +74,6 @@ export default async function Home() {
             <DeferredRecentWorks {...home.recentWorks} />
             <BoldHeadings categories={home.marquee.categories} />
             <FAQ {...home.faq} />
-            <LargeCta {...home.largeCta} />
             <DeferredTestimonials {...home.testimonials} />
         </main>
     )

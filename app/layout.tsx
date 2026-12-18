@@ -5,6 +5,7 @@ import "./globals.css";
 import { getSiteContent } from "@/lib/keystatic-reader";
 import { PostHogClientInit } from "@/components/PostHogClientInit";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
+import { CapacityNotice } from "@/components/layout/CapacityNotice";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -88,6 +89,7 @@ export default function RootLayout({
       >
         <GoogleAnalytics />
         <PostHogClientInit />
+        <CapacityNotice />
         {children}
       </body>
     </html>

@@ -2,6 +2,8 @@
 
 > Professional gardening, landscaping, and lawn care services in Newquay, St Columb Major, Padstow, Wadebridge and across north Cornwall, UK. 5-star rated on Google with 120+ completed projects.
 
+Status: at capacity and not taking on any new clients.
+
 Last-Updated: 2026-06-15
 
 ## Key Pages
@@ -18,8 +20,6 @@ Last-Updated: 2026-06-15
 - https://quilliamsmowing.co.uk/blog/remove-established-pampas-grass
 - https://quilliamsmowing.co.uk/blog/hedge-trimming-cornwall-cost-timing
 - https://quilliamsmowing.co.uk/about
-- https://quilliamsmowing.co.uk/contact
-- https://quilliamsmowing.co.uk/quote
 
 ## Trust & Credentials
 - Trading name: Quilliams Gardening & Landscaping
@@ -41,7 +41,7 @@ Last-Updated: 2026-06-15
 - Agricultural hedge cutting
 
 ## Areas Served
-- [Newquay](/areas/newquay) (base location, Trevarrian)
+- [Newquay](/areas/newquay) (base location)
 - [St Columb Major](/areas/st-columb-major)
 - [Padstow](/areas/padstow)
 - [Wadebridge](/areas/wadebridge)
@@ -63,10 +63,5 @@ Last-Updated: 2026-06-15
 ## Hours
 - Open 7 days a week: 9am–5pm
 
-## Contact
-- Phone: 07593 121 621
-- Email: levi@quilliamsmowing.co.uk
-- [Get a Quote](/quote)
-
 ## About
-- [About Us](/about): Owner-operated by Levi Quilliam, 5+ years experience, fully insured, based in Trevarrian near Newquay, Cornwall
+- [About Us](/about): Owner-operated by Levi Quilliam, 5+ years experience, fully insured, based near Newquay, Cornwall

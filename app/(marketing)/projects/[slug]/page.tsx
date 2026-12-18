@@ -86,7 +86,6 @@ export default async function ProjectDetailPage({
                     ...relatedLinks,
                     { label: "View All Projects", href: "/projects" },
                     { label: "Our Services", href: "/services" },
-                    { label: "Get a Quote", href: "/quote" },
                 ]}
             />
         </>

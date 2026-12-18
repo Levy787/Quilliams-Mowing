@@ -6,7 +6,7 @@
   "hero": {
     "badge": "Services",
     "title": "Gardening Services in Newquay & Cornwall",
-    "description": "Choose the right service for your Newquay or north Cornwall garden: regular lawn care, hedge trimming, garden maintenance, seasonal clearance, mulching or practical garden design. I provide clear scopes, reliable visits and free quotes.",
+    "description": "Choose the right service for your Newquay or north Cornwall garden: regular lawn care, hedge trimming, garden maintenance, seasonal clearance, mulching or practical garden design. I provide clear scopes and reliable visits.",
     "primaryCta": {
       "label": "Get a Quote",
       "href": "/quote"
@@ -54,7 +54,7 @@
   },
   "servicesGrid": {
     "title": "What I can help with",
-    "description": "Pick a service to learn more. If you're not sure, request a quote and I'll recommend the best next step."
+    "description": "Pick a service to learn more."
   },
   "highlights": {
     "title": "Service highlights",

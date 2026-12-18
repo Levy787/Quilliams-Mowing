@@ -2,18 +2,14 @@ import { NextResponse } from "next/server";
 
 import {
     getAboutContent,
-    getContactContent,
     getHomeContent,
-    getOfferBySlug,
     getPricingContent,
     getPrivacyContent,
     getProjectBySlug,
     getProjectsLandingContent,
-    getQuoteContent,
     getServiceBySlug,
     getServicesLandingContent,
     getTermsContent,
-    listOfferSlugs,
     listProjectSlugs,
     listServiceSlugs,
 } from "@/lib/keystatic-reader";
@@ -47,9 +43,6 @@ function normalize(value: string): string {
 }
 
 function priorityFor(result: SearchResult): number {
-    // Highest: conversions
-    if (result.href === "/contact" || result.href === "/quote") return 100;
-
     // Projects (including landing)
     if (
         result.type === "project" ||
@@ -67,9 +60,6 @@ function priorityFor(result: SearchResult): number {
     ) {
         return 70;
     }
-
-    // Offers
-    if (result.type === "offer") return 60;
 
     // Home lowest
     if (result.href === "/") return 0;
@@ -200,8 +190,6 @@ export async function GET(req: Request) {
         pricing,
         servicesLanding,
         projectsLanding,
-        contact,
-        quote,
         privacy,
         terms,
     ] = await Promise.all([
@@ -210,8 +198,6 @@ export async function GET(req: Request) {
         getPricingContent(),
         getServicesLandingContent(),
         getProjectsLandingContent(),
-        getContactContent(),
-        getQuoteContent(),
         getPrivacyContent(),
         getTermsContent(),
     ]);
@@ -277,31 +263,6 @@ export async function GET(req: Request) {
         makeDoc(
             {
                 type: "page",
-                title: "Contact",
-                href: "/contact",
-                snippet: guessSnippet(contact),
-            },
-            [
-                "contact",
-                ...(collectStrings(contact) ?? []),
-            ],
-        ),
-        makeDoc(
-            {
-                type: "page",
-                title: "Get a Quote",
-                href: "/quote",
-                snippet: guessSnippet(quote),
-            },
-            [
-                "quote",
-                "get a quote",
-                ...(collectStrings(quote) ?? []),
-            ],
-        ),
-        makeDoc(
-            {
-                type: "page",
                 title: "Privacy Policy",
                 href: "/privacy",
             },
@@ -355,27 +316,6 @@ export async function GET(req: Request) {
                     snippet: project.subtitle || project.locationLabel,
                 },
                 collectStrings(project),
-            ),
-        );
-    }
-
-    // Offers (dynamic at /[slug])
-    const offerSlugs = await listOfferSlugs();
-    const offers = await Promise.all(
-        offerSlugs.map((slug) => getOfferBySlug(slug)),
-    );
-    for (const offer of offers) {
-        if (!offer) continue;
-
-        docs.push(
-            makeDoc(
-                {
-                    type: "offer",
-                    title: offer.headline,
-                    href: `/${offer.slug}`,
-                    snippet: offer.subheadline,
-                },
-                collectStrings(offer),
             ),
         );
     }

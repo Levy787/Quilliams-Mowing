@@ -14,7 +14,7 @@ const priorityAreaCopy: Record<
     newquay: {
         title: "Gardener Newquay | Recurring Garden Maintenance",
         description:
-            "Local Newquay gardener for recurring maintenance, lawn care, hedges and tidy-ups. Owner-operated from nearby Trevarrian, with clear free quotes.",
+            "Local Newquay gardener for recurring maintenance, lawn care, hedges and tidy-ups. Owner-operated from just outside Newquay, with clear free quotes.",
         heading: "Local Gardener for Garden Maintenance in Newquay",
         subheading:
             "Owner-operated lawn, hedge and recurring garden care across Newquay",
@@ -181,7 +181,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <ul className="space-y-3">
                         <li className="flex items-start gap-3">
                             <span className="text-primary font-bold">✓</span>
-                            <span>{area.travelTime} from my base in Trevarrian</span>
+                            <span>{area.travelTime} from my base</span>
                         </li>
                         <li className="flex items-start gap-3">
                             <span className="text-primary font-bold">✓</span>
@@ -246,27 +246,6 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                         </div>
                     </section>
                 )}
-
-                <section className="bg-muted/50 rounded-lg p-8 text-center">
-                    <h2 className="text-2xl font-semibold mb-4">Get a Free Quote</h2>
-                    <p className="text-muted-foreground mb-6">
-                        Need a gardener in {area.name}? Get in touch for a free, no-obligation quote.
-                    </p>
-                    <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                        <Link
-                            href="/quote"
-                            className="inline-flex min-h-12 items-center justify-center px-6 py-3 bg-primary text-primary-foreground rounded-lg font-medium hover:bg-primary/90 transition-colors"
-                        >
-                            Request a Quote
-                        </Link>
-                        <Link
-                            href="/contact"
-                            className="inline-flex min-h-12 items-center justify-center px-6 py-3 border rounded-lg font-medium hover:bg-muted transition-colors"
-                        >
-                            Contact Us
-                        </Link>
-                    </div>
-                </section>
             </div>
         </main>
     );

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, BadgeCheck, Phone } from "lucide-react";
+import { ArrowRight, BadgeCheck } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -85,12 +85,6 @@ export function AboutHero(props: AboutHeroProps) {
                                     </Button>
                                     <Button size="lg" variant="outline" asChild>
                                         <Link href={props.ctas.secondary.href}>{props.ctas.secondary.label}</Link>
-                                    </Button>
-                                    <Button size="lg" variant="ghost" asChild>
-                                        <Link href={props.ctas.phone.href}>
-                                            <Phone className="h-5 w-5" aria-hidden />
-                                            {props.ctas.phone.label}
-                                        </Link>
                                     </Button>
                                 </div>
 

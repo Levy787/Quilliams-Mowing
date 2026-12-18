@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Phone } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 type HeroHeadlineTone = "normal" | "primary" | "muted";
@@ -94,16 +94,6 @@ export function Hero({
                                 {secondaryCtaLabel}
                                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
                             </Link>
-
-                            <a
-                                href="tel:+447593121621"
-                                className="flex min-h-12 items-center gap-2 text-white/90 hover:text-white transition-colors group"
-                            >
-                                <span className="flex items-center justify-center w-10 h-10 rounded-full bg-white/10 group-hover:bg-white/20 transition-colors">
-                                    <Phone className="w-5 h-5" aria-hidden="true" />
-                                </span>
-                                <span className="text-lg font-medium">07593 121 621</span>
-                            </a>
                         </div>
                     </div>
 

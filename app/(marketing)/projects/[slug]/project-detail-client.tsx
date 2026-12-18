@@ -505,44 +505,6 @@ export default function ProjectDetailClient({
                     </div>
                 </section>
             ) : null}
-
-            {/* Final CTA */}
-            <section className="mx-4 md:mx-8 lg:mx-16 pb-12 md:pb-16">
-                <div className="container mx-auto px-4 lg:px-12">
-                    <div className="relative overflow-hidden rounded-4xl bg-foreground text-background">
-                        <div className="absolute inset-0 bg-[url('/patterns/pattern-1.png')] bg-repeat opacity-10" />
-                        <div className="relative p-6 md:p-10">
-                            <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-                                <div className="min-w-0">
-                                    <div className="text-2xl md:text-3xl font-semibold">
-                                        Want something similar for your garden?
-                                    </div>
-                                    <p className="mt-3 max-w-2xl text-base leading-relaxed text-background/75">
-                                        Tell me what you want improved and I will recommend a practical plan, then quote it clearly.
-                                    </p>
-                                    <div className="mt-4 text-sm text-background/75">
-                                        <Link
-                                            href="/projects"
-                                            className="underline underline-offset-4"
-                                        >
-                                            Back to Projects
-                                        </Link>
-                                    </div>
-                                </div>
-
-                                <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-                                    <Button asChild size="lg">
-                                        <Link href="/quote">Get a Quote</Link>
-                                    </Button>
-                                    <Button asChild size="lg" variant="outline">
-                                        <Link href="/contact">Contact Me</Link>
-                                    </Button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
         </main>
     );
 }

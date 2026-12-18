@@ -1,10 +1,8 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
-import { Calculator, CheckCircle2, Send } from "lucide-react";
+import { Calculator, CheckCircle2 } from "lucide-react";
 
-import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Label } from "@/components/ui/label";
 import {
@@ -108,21 +106,6 @@ function buildEstimate(state: CalcState, config: CalculatorConfig): Estimate {
 
 function formatCurrency(amount: number) {
     return `£${amount.toLocaleString()}`;
-}
-
-function buildQuoteQuery(state: CalcState, estimate: Estimate) {
-    const params = new URLSearchParams();
-    params.set("jobType", state.jobType);
-    params.set("yardSize", state.yardSize);
-    params.set("condition", state.condition);
-    params.set("access", state.access);
-    params.set("greenWaste", state.greenWaste ? "1" : "0");
-    params.set("pruning", state.pruning ? "1" : "0");
-    params.set("hedgeTrim", state.hedgeTrim ? "1" : "0");
-    params.set("frequency", state.frequency);
-    params.set("estimateLow", String(estimate.low));
-    params.set("estimateHigh", String(estimate.high));
-    return params.toString();
 }
 
 export type PricingCalculatorProps = {
@@ -232,10 +215,6 @@ export function PricingCalculator(props: PricingCalculatorProps) {
     const estimate = React.useMemo(
         () => buildEstimate(state, calculatorConfig),
         [state, calculatorConfig]
-    );
-    const quoteQuery = React.useMemo(
-        () => buildQuoteQuery(state, estimate),
-        [state, estimate]
     );
 
     return (
@@ -472,30 +451,9 @@ export function PricingCalculator(props: PricingCalculatorProps) {
                                         </div>
                                     </div>
 
-                                    <div className="mt-8 rounded-4xl border border-border bg-muted/25 p-5">
-                                        <div className="text-sm font-semibold text-foreground">
-                                            {props.sendTitle}
-                                        </div>
-                                        <p className="mt-2 text-sm text-muted-foreground">
-                                            {props.sendDescription}
-                                        </p>
-
-                                        <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center">
-                                            <Button asChild size="lg">
-                                                <Link href={`/quote?${quoteQuery}`}>
-                                                    <Send className="h-5 w-5" aria-hidden />
-                                                    {props.sendPrimaryCtaLabel}
-                                                </Link>
-                                            </Button>
-                                            <Button asChild size="lg" variant="outline">
-                                                <Link href={props.sendSecondaryCtaHref}>{props.sendSecondaryCtaLabel}</Link>
-                                            </Button>
-                                        </div>
-
-                                        <p className="mt-4 text-xs text-muted-foreground">
-                                            {props.disclaimer}
-                                        </p>
-                                    </div>
+                                    <p className="mt-8 text-xs text-muted-foreground">
+                                        {props.disclaimer}
+                                    </p>
                                 </div>
                             </div>
                         </div>

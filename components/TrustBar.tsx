@@ -1,4 +1,4 @@
-import { Star, Shield, MapPin, Zap } from "lucide-react";
+import { Star, Shield, MapPin } from "lucide-react";
 import {
     GOOGLE_BUSINESS_PROFILE_URL,
     GOOGLE_REVIEW_COUNT,
@@ -43,12 +43,6 @@ export function TrustBar() {
                     <span>Local to Newquay</span>
                 </span>
                 
-                <span className="hidden sm:inline text-muted-foreground/70">•</span>
-                
-                <span className="flex items-center gap-2">
-                    <Zap className="w-4 h-4 text-yellow-500" />
-                    <span>Same-week availability</span>
-                </span>
 
                 <span className="hidden lg:inline text-muted-foreground/70">•</span>
 

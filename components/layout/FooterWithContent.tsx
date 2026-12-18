@@ -52,11 +52,6 @@ export async function FooterWithContent() {
             connectHeading={site.footer?.connectHeading?.trim() || undefined}
             businessHoursHeading={site.footer?.businessHoursHeading?.trim() || undefined}
             businessHours={businessHours.length ? businessHours : undefined}
-            phoneLabel={site.footer?.phoneLabel?.trim() || undefined}
-            phoneNumber={site.footer?.phoneNumber?.trim() || undefined}
-            phoneDisplay={site.footer?.phoneDisplay?.trim() || undefined}
-            subscribeHeading={site.footer?.subscribeHeading?.trim() || undefined}
-            subscribeText={site.footer?.subscribeText?.trim() || undefined}
             socialLinks={socialLinks.length ? socialLinks : undefined}
             copyrightText={site.footer?.copyrightText?.trim() || undefined}
             creditText={site.footer?.creditText?.trim() || undefined}

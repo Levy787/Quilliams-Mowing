@@ -208,3 +208,9 @@
     }
   }
 }
+
+/* Closed to new clients: hide every remaining link to the removed quote and contact pages. */
+a[href^="/quote"],
+a[href^="/contact"] {
+  display: none !important;
+}

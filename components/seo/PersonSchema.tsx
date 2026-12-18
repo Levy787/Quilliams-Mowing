@@ -18,7 +18,7 @@ export function PersonSchema() {
       "Levi Quilliam is the founder and lead gardener at Quilliams Gardening & Landscaping, providing lawn care, hedge trimming, garden maintenance and practical landscaping across Newquay and Cornwall.",
     homeLocation: {
       "@type": "Place",
-      name: "Trevarrian, Cornwall",
+      name: "Cornwall",
     },
     knowsAbout: [
       "Lawn care",
